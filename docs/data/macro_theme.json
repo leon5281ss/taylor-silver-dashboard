@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:59:59+00:00",
+  "updatedAt": "2026-12-03T21:37:41+00:00",
   "dataStatus": "partial",
   "macroThemeScore": 41,
   "macroThemeLabel": "偏空環境",
@@ -64,7 +64,7 @@
       "maxScore": 10,
       "name": "金銀比",
       "label": "金銀比橫盤",
-      "value": "金銀比橫盤，最新約 80.52",
+      "value": "金銀比橫盤，最新約 81.40",
       "status": "neutral",
       "source": "yfinance GC=F / SI=F"
     },
