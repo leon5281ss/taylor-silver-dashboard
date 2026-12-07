@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:42:23+00:00",
+  "updatedAt": "2026-12-07T20:01:13+00:00",
   "dataStatus": "live",
   "keywords": {
     "english": [
@@ -40,32 +40,15 @@
       "sourceLabel": "FinMind TaiwanStockPrice 00738U",
       "source": "FinMind TaiwanStockPrice 00738U",
       "dataDelay": true,
-      "lastCloseDate": "2026-12-04",
-      "latestClose": 34.36,
-      "changePercent": -3.1567,
+      "lastCloseDate": "2026-12-07",
+      "latestClose": 35.73,
+      "changePercent": 3.9872,
       "recentMacdHistogram": [
-        0.155846,
         0.317913,
-        0.3564
+        0.3564,
+        0.473505
       ],
       "prices": [
-        {
-          "date": "2025-11-24",
-          "open": 41.43,
-          "high": 41.49,
-          "low": 41.2,
-          "close": 41.4,
-          "volume": 2269891,
-          "k": 26.617,
-          "d": 43.366,
-          "j": -6.8811,
-          "macd": 0.66409,
-          "macdSignal": 0.814182,
-          "macdHistogram": -0.150092,
-          "volumeRatio5": 0.5681,
-          "volumeRatio20": 0.454,
-          "changePercent": 0.5098
-        },
         {
           "date": "2025-11-25",
           "open": 42.35,
@@ -4298,6 +4281,23 @@
           "volumeRatio5": 1.3409,
           "volumeRatio20": 1.31,
           "changePercent": -3.1567
+        },
+        {
+          "date": "2026-12-07",
+          "open": 36.06,
+          "high": 36.52,
+          "low": 35.73,
+          "close": 35.73,
+          "volume": 3910926,
+          "k": 67.887,
+          "d": 55.2012,
+          "j": 93.2584,
+          "macd": -2.066449,
+          "macdSignal": -2.539954,
+          "macdHistogram": 0.473505,
+          "volumeRatio5": 1.0297,
+          "volumeRatio20": 1.0612,
+          "changePercent": 3.9872
         }
       ]
     },
@@ -4307,35 +4307,18 @@
       "typeLabel": "美股白銀 ETF",
       "currency": "USD",
       "sourceStatus": "success",
-      "sourceLabel": "yfinance SLV; Stooq failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=slv.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x70cfb04dac90>, 'Connection to stooq.com timed out. (connect timeout=30)'))",
-      "source": "yfinance SLV; Stooq failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=slv.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x70cfb04dac90>, 'Connection to stooq.com timed out. (connect timeout=30)'))",
+      "sourceLabel": "yfinance SLV; Stooq failed: Stooq returned no rows for slv.us",
+      "source": "yfinance SLV; Stooq failed: Stooq returned no rows for slv.us",
       "dataDelay": true,
-      "lastCloseDate": "2026-12-04",
-      "latestClose": 41.72,
-      "changePercent": 0.4575,
+      "lastCloseDate": "2026-12-07",
+      "latestClose": 40.71,
+      "changePercent": -2.4209,
       "recentMacdHistogram": [
-        0.180666,
         0.405383,
-        0.564035
+        0.564035,
+        0.595094
       ],
       "prices": [
-        {
-          "date": "2025-12-08",
-          "open": 52.89,
-          "high": 52.97,
-          "low": 52.26,
-          "close": 52.71,
-          "volume": 19711200,
-          "k": 86.9837,
-          "d": 84.3746,
-          "j": 92.2019,
-          "macd": 2.22138,
-          "macdSignal": 1.744434,
-          "macdHistogram": 0.476946,
-          "volumeRatio5": 0.5193,
-          "volumeRatio20": 0.5953,
-          "changePercent": -0.4533
-        },
         {
           "date": "2025-12-09",
           "open": 53.39,
@@ -8568,6 +8551,23 @@
           "volumeRatio5": 0.9549,
           "volumeRatio20": 0.9325,
           "changePercent": 0.4575
+        },
+        {
+          "date": "2026-12-07",
+          "open": 40.67,
+          "high": 41.12,
+          "low": 40.2805,
+          "close": 40.71,
+          "volume": 11338884,
+          "k": 78.5414,
+          "d": 65.6847,
+          "j": 104.2548,
+          "macd": -2.068845,
+          "macdSignal": -2.663939,
+          "macdHistogram": 0.595094,
+          "volumeRatio5": 0.5106,
+          "volumeRatio20": 0.4573,
+          "changePercent": -2.4209
         }
       ]
     },
@@ -8580,13 +8580,13 @@
       "sourceLabel": "yfinance SI=F；使用白銀期貨 SI=F 作為參考",
       "source": "yfinance SI=F；使用白銀期貨 SI=F 作為參考",
       "dataDelay": true,
-      "lastCloseDate": "2026-12-06",
-      "latestClose": 46.155,
-      "changePercent": 1.0332,
+      "lastCloseDate": "2026-12-07",
+      "latestClose": 45.17,
+      "changePercent": -1.123,
       "recentMacdHistogram": [
         0.429973,
         0.591983,
-        0.721321
+        0.658461
       ],
       "prices": [
         {
@@ -12823,21 +12823,21 @@
           "changePercent": -0.5291
         },
         {
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "open": 46.62,
           "high": 47.415,
-          "low": 46.0,
-          "close": 46.155,
-          "volume": 10823,
-          "k": 75.6506,
-          "d": 59.8322,
-          "j": 107.2875,
-          "macd": -2.246802,
-          "macdSignal": -2.968123,
-          "macdHistogram": 0.721321,
-          "volumeRatio5": 4.1224,
-          "volumeRatio20": 2.9759,
-          "changePercent": 1.0332
+          "low": 44.74,
+          "close": 45.17,
+          "volume": 46786,
+          "k": 71.1914,
+          "d": 58.3458,
+          "j": 96.8826,
+          "macd": -2.325378,
+          "macdSignal": -2.983838,
+          "macdHistogram": 0.658461,
+          "volumeRatio5": 4.7653,
+          "volumeRatio20": 8.6082,
+          "changePercent": -1.123
         }
       ]
     }
@@ -12881,7 +12881,7 @@
   },
   "sourceLabel": {
     "00738U": "FinMind TaiwanStockPrice 00738U",
-    "SLV": "yfinance SLV; Stooq failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=slv.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x70cfb04dac90>, 'Connection to stooq.com timed out. (connect timeout=30)'))",
+    "SLV": "yfinance SLV; Stooq failed: Stooq returned no rows for slv.us",
     "XAGUSD": "yfinance SI=F；使用白銀期貨 SI=F 作為參考"
   },
   "dataDelay": {
@@ -12890,8 +12890,8 @@
     "XAGUSD": true
   },
   "lastCloseDate": {
-    "00738U": "2026-12-04",
-    "SLV": "2026-12-04",
-    "XAGUSD": "2026-12-06"
+    "00738U": "2026-12-07",
+    "SLV": "2026-12-07",
+    "XAGUSD": "2026-12-07"
   }
 }
