@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T10:32:33+00:00",
+  "updatedAt": "2026-12-10T23:17:43+00:00",
   "dataStatus": "partial",
-  "macroThemeScore": 41,
+  "macroThemeScore": 36,
   "macroThemeLabel": "偏空環境",
   "macroThemeDescription": "美元、利率或資金面不利，綠燈也應降低部位。",
   "items": {
@@ -60,12 +60,12 @@
       "source": "manual fallback"
     },
     "goldSilverRatio": {
-      "score": 5,
+      "score": 0,
       "maxScore": 10,
       "name": "金銀比",
-      "label": "金銀比橫盤",
-      "value": "金銀比橫盤，最新約 83.40",
-      "status": "neutral",
+      "label": "白銀相對黃金轉弱",
+      "value": "金銀比上升，最新約 85.50",
+      "status": "bearish",
       "source": "yfinance GC=F / SI=F"
     },
     "themeHeat": {
