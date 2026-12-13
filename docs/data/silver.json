@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:42:33+00:00",
+  "updatedAt": "2026-12-13T22:06:13+00:00",
   "dataStatus": "live",
   "keywords": {
     "english": [
@@ -4307,8 +4307,8 @@
       "typeLabel": "美股白銀 ETF",
       "currency": "USD",
       "sourceStatus": "success",
-      "sourceLabel": "yfinance SLV; Stooq failed: Stooq returned no rows for slv.us",
-      "source": "yfinance SLV; Stooq failed: Stooq returned no rows for slv.us",
+      "sourceLabel": "yfinance SLV; Stooq failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=slv.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7db334f184d0>, 'Connection to stooq.com timed out. (connect timeout=30)'))",
+      "source": "yfinance SLV; Stooq failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=slv.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7db334f184d0>, 'Connection to stooq.com timed out. (connect timeout=30)'))",
       "dataDelay": true,
       "lastCloseDate": "2026-12-11",
       "latestClose": 39.32,
@@ -12881,7 +12881,7 @@
   },
   "sourceLabel": {
     "00738U": "FinMind TaiwanStockPrice 00738U",
-    "SLV": "yfinance SLV; Stooq failed: Stooq returned no rows for slv.us",
+    "SLV": "yfinance SLV; Stooq failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=slv.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7db334f184d0>, 'Connection to stooq.com timed out. (connect timeout=30)'))",
     "XAGUSD": "yfinance SI=F；使用白銀期貨 SI=F 作為參考"
   },
   "dataDelay": {
