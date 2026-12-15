@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:25:12+00:00",
+  "updatedAt": "2026-12-15T16:05:49+00:00",
   "dataStatus": "live",
   "keywords": {
     "english": [
@@ -40,32 +40,15 @@
       "sourceLabel": "FinMind TaiwanStockPrice 00738U",
       "source": "FinMind TaiwanStockPrice 00738U",
       "dataDelay": true,
-      "lastCloseDate": "2026-12-14",
-      "latestClose": 33.88,
-      "changePercent": 1.3764,
+      "lastCloseDate": "2026-12-15",
+      "latestClose": 33.33,
+      "changePercent": -1.6234,
       "recentMacdHistogram": [
-        0.597187,
         0.447436,
-        0.377713
+        0.377713,
+        0.296489
       ],
       "prices": [
-        {
-          "date": "2025-12-02",
-          "open": 47.6,
-          "high": 47.79,
-          "low": 47.09,
-          "close": 47.73,
-          "volume": 6224175,
-          "k": 81.8991,
-          "d": 68.5215,
-          "j": 108.6542,
-          "macd": 1.492482,
-          "macdSignal": 1.025915,
-          "macdHistogram": 0.466567,
-          "volumeRatio5": 0.8939,
-          "volumeRatio20": 1.1346,
-          "changePercent": 1.2516
-        },
         {
           "date": "2025-12-03",
           "open": 48.53,
@@ -4298,6 +4281,23 @@
           "volumeRatio5": 0.6697,
           "volumeRatio20": 0.4104,
           "changePercent": 1.3764
+        },
+        {
+          "date": "2026-12-15",
+          "open": 32.87,
+          "high": 33.37,
+          "low": 32.77,
+          "close": 33.33,
+          "volume": 1987795,
+          "k": 33.4461,
+          "d": 48.8456,
+          "j": 2.6473,
+          "macd": -1.535394,
+          "macdSignal": -1.831883,
+          "macdHistogram": 0.296489,
+          "volumeRatio5": 0.8734,
+          "volumeRatio20": 0.5643,
+          "changePercent": -1.6234
         }
       ]
     },
@@ -4310,49 +4310,15 @@
       "sourceLabel": "yfinance SLV; Stooq failed: Stooq returned no rows for slv.us",
       "source": "yfinance SLV; Stooq failed: Stooq returned no rows for slv.us",
       "dataDelay": true,
-      "lastCloseDate": "2026-12-11",
-      "latestClose": 39.32,
-      "changePercent": 0.1273,
+      "lastCloseDate": "2026-12-15",
+      "latestClose": 38.77,
+      "changePercent": 2.702,
       "recentMacdHistogram": [
-        0.724913,
-        0.570327,
-        0.466636
+        0.466636,
+        0.295832,
+        0.256531
       ],
       "prices": [
-        {
-          "date": "2025-12-15",
-          "open": 57.84,
-          "high": 58.2,
-          "low": 57.02,
-          "close": 58.11,
-          "volume": 43227800,
-          "k": 87.2504,
-          "d": 87.7683,
-          "j": 86.2146,
-          "macd": 3.071068,
-          "macdSignal": 2.485218,
-          "macdHistogram": 0.585849,
-          "volumeRatio5": 0.7099,
-          "volumeRatio20": 1.0759,
-          "changePercent": 3.5829
-        },
-        {
-          "date": "2025-12-16",
-          "open": 57.61,
-          "high": 57.99,
-          "low": 57.1,
-          "close": 57.73,
-          "volume": 32461300,
-          "k": 87.7716,
-          "d": 87.7694,
-          "j": 87.776,
-          "macd": 3.131154,
-          "macdSignal": 2.614405,
-          "macdHistogram": 0.516749,
-          "volumeRatio5": 0.5856,
-          "volumeRatio20": 0.7991,
-          "changePercent": -0.6539
-        },
         {
           "date": "2025-12-17",
           "open": 59.27,
@@ -8558,16 +8524,50 @@
           "high": 39.5,
           "low": 38.51,
           "close": 39.32,
-          "volume": 18095600,
+          "volume": 18155900,
           "k": 48.8201,
           "d": 63.9725,
           "j": 18.5151,
           "macd": -1.600248,
           "macdSignal": -2.066883,
           "macdHistogram": 0.466636,
-          "volumeRatio5": 0.8959,
-          "volumeRatio20": 0.6879,
+          "volumeRatio5": 0.8983,
+          "volumeRatio20": 0.6901,
           "changePercent": 0.1273
+        },
+        {
+          "date": "2026-12-14",
+          "open": 38.53,
+          "high": 38.71,
+          "low": 37.64,
+          "close": 37.75,
+          "volume": 20126800,
+          "k": 33.2935,
+          "d": 53.7462,
+          "j": -7.6119,
+          "macd": -1.697093,
+          "macdSignal": -1.992925,
+          "macdHistogram": 0.295832,
+          "volumeRatio5": 0.9398,
+          "volumeRatio20": 0.76,
+          "changePercent": -3.9929
+        },
+        {
+          "date": "2026-12-15",
+          "open": 38.36,
+          "high": 39.075,
+          "low": 38.3,
+          "close": 38.77,
+          "volume": 8595306,
+          "k": 29.8671,
+          "d": 45.7865,
+          "j": -1.9717,
+          "macd": -1.672262,
+          "macdSignal": -1.928793,
+          "macdHistogram": 0.256531,
+          "volumeRatio5": 0.4176,
+          "volumeRatio20": 0.3368,
+          "changePercent": 2.702
         }
       ]
     },
@@ -8580,32 +8580,15 @@
       "sourceLabel": "yfinance SI=F；使用白銀期貨 SI=F 作為參考",
       "source": "yfinance SI=F；使用白銀期貨 SI=F 作為參考",
       "dataDelay": true,
-      "lastCloseDate": "2026-12-14",
-      "latestClose": 42.025,
-      "changePercent": -2.9266,
+      "lastCloseDate": "2026-12-15",
+      "latestClose": 43.205,
+      "changePercent": 3.5346,
       "recentMacdHistogram": [
-        0.621171,
         0.520226,
-        0.370402
+        0.351576,
+        0.342345
       ],
       "prices": [
-        {
-          "date": "2025-12-16",
-          "open": 62.665,
-          "high": 63.0,
-          "low": 62.54,
-          "close": 62.7,
-          "volume": 70,
-          "k": 84.6854,
-          "d": 86.0657,
-          "j": 81.9249,
-          "macd": 3.34677,
-          "macdSignal": 2.857881,
-          "macdHistogram": 0.488889,
-          "volumeRatio5": 0.1986,
-          "volumeRatio20": 0.0195,
-          "changePercent": -0.3813
-        },
         {
           "date": "2025-12-17",
           "open": 65.28,
@@ -12824,20 +12807,37 @@
         },
         {
           "date": "2026-12-14",
+          "open": 43.715,
+          "high": 43.715,
+          "low": 41.73,
+          "close": 41.73,
+          "volume": 319,
+          "k": 35.6841,
+          "d": 53.677,
+          "j": -0.3015,
+          "macd": -1.92709,
+          "macdSignal": -2.278666,
+          "macdHistogram": 0.351576,
+          "volumeRatio5": 1.0535,
+          "volumeRatio20": 0.101,
+          "changePercent": -3.6081
+        },
+        {
+          "date": "2026-12-15",
           "open": 42.03,
-          "high": 42.32,
+          "high": 43.49,
           "low": 41.895,
-          "close": 42.025,
-          "volume": 2666,
-          "k": 36.6428,
-          "d": 53.9965,
-          "j": 1.9354,
-          "macd": -1.903557,
-          "macdSignal": -2.273959,
-          "macdHistogram": 0.370402,
-          "volumeRatio5": 3.4525,
-          "volumeRatio20": 0.8139,
-          "changePercent": -2.9266
+          "close": 43.205,
+          "volume": 30673,
+          "k": 34.2839,
+          "d": 47.2126,
+          "j": 8.4265,
+          "macd": -1.850735,
+          "macdSignal": -2.19308,
+          "macdHistogram": 0.342345,
+          "volumeRatio5": 4.8506,
+          "volumeRatio20": 6.543,
+          "changePercent": 3.5346
         }
       ]
     }
@@ -12890,8 +12890,8 @@
     "XAGUSD": true
   },
   "lastCloseDate": {
-    "00738U": "2026-12-14",
-    "SLV": "2026-12-11",
-    "XAGUSD": "2026-12-14"
+    "00738U": "2026-12-15",
+    "SLV": "2026-12-15",
+    "XAGUSD": "2026-12-15"
   }
 }
