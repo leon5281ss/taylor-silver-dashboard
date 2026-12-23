@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:28:15+00:00",
+  "updatedAt": "2026-12-23T02:39:11+00:00",
   "dataStatus": "live",
   "keywords": {
     "english": [
@@ -8558,15 +8558,15 @@
           "high": 38.2,
           "low": 37.81,
           "close": 37.9,
-          "volume": 15568500,
+          "volume": 15638400,
           "k": 21.7344,
           "d": 29.0109,
           "j": 7.1814,
           "macd": -1.550836,
           "macdSignal": -1.724691,
           "macdHistogram": 0.173855,
-          "volumeRatio5": 0.8935,
-          "volumeRatio20": 0.6705,
+          "volumeRatio5": 0.8967,
+          "volumeRatio20": 0.6735,
           "changePercent": -1.584
         }
       ]
@@ -8581,12 +8581,12 @@
       "source": "yfinance SI=F；使用白銀期貨 SI=F 作為參考",
       "dataDelay": true,
       "lastCloseDate": "2026-12-22",
-      "latestClose": 41.175,
-      "changePercent": -1.7889,
+      "latestClose": 41.77,
+      "changePercent": -0.3697,
       "recentMacdHistogram": [
         0.280383,
         0.235574,
-        0.165024
+        0.202995
       ],
       "prices": [
         {
@@ -12811,33 +12811,33 @@
           "high": 42.715,
           "low": 41.925,
           "close": 41.925,
-          "volume": 4,
+          "volume": 36,
           "k": 22.9185,
           "d": 29.502,
           "j": 9.7515,
           "macd": -1.711162,
           "macdSignal": -1.946736,
           "macdHistogram": 0.235574,
-          "volumeRatio5": 0.0355,
-          "volumeRatio20": 0.0013,
+          "volumeRatio5": 0.3025,
+          "volumeRatio20": 0.0114,
           "changePercent": -1.9206
         },
         {
           "date": "2026-12-22",
-          "open": 42.265,
-          "high": 42.515,
-          "low": 40.885,
-          "close": 41.175,
-          "volume": 22660,
-          "k": 17.5455,
-          "d": 25.5165,
-          "j": 1.6036,
-          "macd": -1.740456,
-          "macdSignal": -1.90548,
-          "macdHistogram": 0.165024,
-          "volumeRatio5": 4.9567,
-          "volumeRatio20": 5.2862,
-          "changePercent": -1.7889
+          "open": 41.765,
+          "high": 41.97,
+          "low": 41.49,
+          "close": 41.77,
+          "volume": 2657,
+          "k": 18.7194,
+          "d": 25.9078,
+          "j": 4.3425,
+          "macd": -1.692992,
+          "macdSignal": -1.895987,
+          "macdHistogram": 0.202995,
+          "volumeRatio5": 4.6017,
+          "volumeRatio20": 0.8081,
+          "changePercent": -0.3697
         }
       ]
     }
