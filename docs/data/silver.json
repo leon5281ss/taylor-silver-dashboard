@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:04:50+00:00",
+  "updatedAt": "2026-12-29T04:16:32+00:00",
   "dataStatus": "live",
   "keywords": {
     "english": [
@@ -4311,12 +4311,12 @@
       "source": "yfinance SLV; Stooq failed: Stooq returned no rows for slv.us",
       "dataDelay": true,
       "lastCloseDate": "2026-12-28",
-      "latestClose": 37.635,
-      "changePercent": -1.7363,
+      "latestClose": 37.72,
+      "changePercent": -1.5144,
       "recentMacdHistogram": [
         0.124933,
         0.164141,
-        0.152461
+        0.157886
       ],
       "prices": [
         {
@@ -8556,18 +8556,18 @@
           "date": "2026-12-28",
           "open": 37.75,
           "high": 37.82,
-          "low": 37.55,
-          "close": 37.635,
-          "volume": 7453733,
-          "k": 34.7184,
-          "d": 30.7653,
-          "j": 42.6245,
-          "macd": -1.431616,
-          "macdSignal": -1.584077,
-          "macdHistogram": 0.152461,
-          "volumeRatio5": 0.61,
-          "volumeRatio20": 0.397,
-          "changePercent": -1.7363
+          "low": 37.52,
+          "close": 37.72,
+          "volume": 13259200,
+          "k": 35.7487,
+          "d": 31.1088,
+          "j": 45.0286,
+          "macd": -1.424835,
+          "macdSignal": -1.582721,
+          "macdHistogram": 0.157886,
+          "volumeRatio5": 0.991,
+          "volumeRatio20": 0.6955,
+          "changePercent": -1.5144
         }
       ]
     },
@@ -8581,12 +8581,12 @@
       "source": "yfinance SI=F；使用白銀期貨 SI=F 作為參考",
       "dataDelay": true,
       "lastCloseDate": "2026-12-28",
-      "latestClose": 41.905,
-      "changePercent": -1.2234,
+      "latestClose": 42.695,
+      "changePercent": 0.6388,
       "recentMacdHistogram": [
         0.140548,
         0.204297,
-        0.217037
+        0.267453
       ],
       "prices": [
         {
@@ -12811,33 +12811,33 @@
           "high": 42.435,
           "low": 42.285,
           "close": 42.424,
-          "volume": 49,
+          "volume": 42,
           "k": 31.2032,
           "d": 25.6736,
           "j": 42.2622,
           "macd": -1.61813,
           "macdSignal": -1.822427,
           "macdHistogram": 0.204297,
-          "volumeRatio5": 0.8333,
-          "volumeRatio20": 0.0646,
+          "volumeRatio5": 0.7317,
+          "volumeRatio20": 0.0554,
           "changePercent": 2.3227
         },
         {
           "date": "2026-12-28",
-          "open": 43.225,
-          "high": 43.24,
-          "low": 41.67,
-          "close": 41.905,
-          "volume": 24899,
-          "k": 35.6993,
-          "d": 29.0155,
-          "j": 49.0669,
-          "macd": -1.551131,
-          "macdSignal": -1.768168,
-          "macdHistogram": 0.217037,
-          "volumeRatio5": 4.9424,
-          "volumeRatio20": 16.4176,
-          "changePercent": -1.2234
+          "open": 42.12,
+          "high": 42.715,
+          "low": 42.06,
+          "close": 42.695,
+          "volume": 4800,
+          "k": 45.9778,
+          "d": 32.4417,
+          "j": 73.0499,
+          "macd": -1.488111,
+          "macdSignal": -1.755564,
+          "macdHistogram": 0.267453,
+          "volumeRatio5": 4.7216,
+          "volumeRatio20": 9.3878,
+          "changePercent": 0.6388
         }
       ]
     }
