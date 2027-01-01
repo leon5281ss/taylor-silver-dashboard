@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T02:56:44+00:00",
+  "updatedAt": "2027-01-01T15:13:51+00:00",
   "dataStatus": "live",
   "keywords": {
     "english": [
@@ -8581,12 +8581,12 @@
       "source": "yfinance SI=F；使用白銀期貨 SI=F 作為參考",
       "dataDelay": true,
       "lastCloseDate": "2026-12-31",
-      "latestClose": 42.54,
-      "changePercent": 5.6265,
+      "latestClose": 42.442,
+      "changePercent": 5.3831,
       "recentMacdHistogram": [
         0.167646,
         0.102951,
-        0.217169
+        0.210915
       ],
       "prices": [
         {
@@ -12824,20 +12824,20 @@
         },
         {
           "date": "2026-12-31",
-          "open": 0.0,
-          "high": 0.0,
-          "low": 0.0,
-          "close": 42.54,
-          "volume": 0,
-          "k": 44.5502,
-          "d": 30.58,
-          "j": 72.4907,
-          "macd": -1.434673,
-          "macdSignal": -1.651842,
-          "macdHistogram": 0.217169,
-          "volumeRatio5": 0.0,
-          "volumeRatio20": 0.0,
-          "changePercent": 5.6265
+          "open": 42.22,
+          "high": 42.61,
+          "low": 41.92,
+          "close": 42.442,
+          "volume": 412,
+          "k": 40.6116,
+          "d": 29.2671,
+          "j": 63.3007,
+          "macd": -1.442491,
+          "macdSignal": -1.653406,
+          "macdHistogram": 0.210915,
+          "volumeRatio5": 1.3853,
+          "volumeRatio20": 1.5926,
+          "changePercent": 5.3831
         }
       ]
     }
